@@ -33,7 +33,7 @@ class Pet extends Model
     // Una mascota pertenece a un usuario (su dueño).
     public function owner(): BelongsTo
     {
-        return $this->belongsTo(User::class);
+        return $this->belongsTo(User::class, 'user_id');
     }
 
     // Una mascota puede tener muchas etiquetas y una etiqueta puede estar en muchas mascotas.
