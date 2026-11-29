@@ -1,0 +1,43 @@
+# Secretos y configuración local
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencias y artefactos de compilación
+**/vendor/
+**/node_modules/
+**/public/build/
+
+# Logs, cachés y resultados temporales
+**/*.log
+**/*.tmp
+**/*.bak
+**/*.swp
+**/.phpunit.result.cache
+**/storage/logs/*
+!**/storage/logs/.gitignore
+**/storage/framework/cache/**
+**/storage/framework/sessions/**
+**/storage/framework/views/**
+**/storage/framework/testing/**
+**/bootstrap/cache/*
+!**/bootstrap/cache/.gitignore
+
+# Bases de datos locales y datos binarios
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+
+# Claves y certificados privados
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

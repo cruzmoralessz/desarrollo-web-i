@@ -1,0 +1,7 @@
+*
+!.gitignore
+
+# Mantener disponible el CSV de demostración documentado para las pruebas.
+!demo/
+demo/*
+!demo/products-50000.csv
